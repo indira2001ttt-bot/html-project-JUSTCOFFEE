@@ -467,6 +467,74 @@ footer p {
   opacity: 0.9;
 }
 
+@media (max-width: 768px) {
+
+.container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+nav ul {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+.hero-content h2 {
+    font-size: 26px;
+  }
+
+.hero-content p {
+    font-size: 18px;
+  }
+
+.about-wrapper {
+    flex-direction: column;
+  }
+
+.card-image img {
+    width: 100%;
+  }
+
+.menu-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+.akcii-container {
+    grid-template-columns: 1fr;
+  }
+
+.akcii-item img {
+    width: 100%;
+  }
+
+.photozona {
+    flex-direction: column;
+    text-align: center;
+  }
+
+.photozona-img {
+    width: 100%;
+  }
+
+.detskaya-zona {
+    flex-direction: column;
+    text-align: center;
+  }
+
+.detskaya-zona-img {
+    width: 100%;
+  }
+
+.otzyvy-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+.kontakty-container p {
+    font-size: 16px;
+  }
+
+}
+
 
 
 
